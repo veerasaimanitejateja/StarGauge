@@ -1,0 +1,1 @@
+<html>Rate Movie Page</html>

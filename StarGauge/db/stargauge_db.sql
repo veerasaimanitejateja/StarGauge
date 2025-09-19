@@ -1,0 +1,1 @@
+-- MySQL script to create database and tables
